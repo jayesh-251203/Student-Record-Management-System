@@ -1,2 +1,46 @@
-# Student-Record-Management-System
-A CLI-based Java CRUD system for managing student records. Features include adding, viewing, updating, and deleting student information with ID, name, and marks. Uses ArrayList for data storage with simple menu-driven interface. Perfect for learning basic Java operations and data management.
+Student Record Management System
+A Java-based console application for managing student records with complete CRUD functionality.
+
+Features
+Add Student - Create new student records with auto-generated ID
+
+View Students - Display all student records
+
+Update Student - Modify existing student information
+
+Delete Student - Remove student records from system
+
+Auto ID Generation - Automatic student ID assignment
+
+Menu-driven Interface - Simple console navigation
+
+How to Run
+bash
+javac Student.java StudentTest.java
+java StudentTest
+Project Structure
+Student.java - Student class with ID, name, marks fields
+
+StudentTest.java - Main application with menu system
+
+Technologies Used
+Java Programming Language
+
+ArrayList for data storage
+
+Scanner class for user input
+
+Object-Oriented Programming
+
+Usage
+Run the program
+
+Choose from menu options (1-5)
+
+Add students with name and marks
+
+View all records in the system
+
+Update or delete using student ID
+
+Exit when done
